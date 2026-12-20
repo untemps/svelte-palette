@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { Palette, DEFAULT_LABELS } from '$lib'
-	import type { ColorsProp, ColorValue, PaletteLabels } from '$lib/types'
+	import { Palette, DEFAULT_LABELS } from '../../lib'
+	import type { ColorsProp, ColorValue, PaletteLabels } from '../../lib/types'
 
 	import Card from '../components/Card.svelte'
 	import { getPaletteTheme } from '../lib/theme.svelte'

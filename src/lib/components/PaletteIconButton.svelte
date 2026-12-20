@@ -45,12 +45,11 @@
 	data-testid="__palette-icon-button__"
 	type="button"
 	{...restProps}
-	class="icon_button__button {className}"
-	class:icon_button__button--active={isActive}
+	class={['icon_button__button', className, { 'icon_button__button--active': isActive }]}
 	{onclick}
 >
 	{#if icon && ICONS[icon]}
-		{@const IconComponent = ICONS[icon]}
+		{const IconComponent = $derived(ICONS[icon])}
 		<IconComponent />
 	{/if}
 </button>

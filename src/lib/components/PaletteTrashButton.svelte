@@ -30,8 +30,7 @@
 	type="button"
 	aria-label={deleteLabel}
 	{...restProps}
-	class="trash_button__button {className}"
-	class:trash_button__button--active={isActive}
+	class={['trash_button__button', className, { 'trash_button__button--active': isActive }]}
 	{onclick}
 >
 	<TrashIcon />
