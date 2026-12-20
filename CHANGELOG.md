@@ -1,3 +1,107 @@
+# [6.0.0](https://github.com/untemps/svelte-palette/compare/v5.4.1...v6.0.0) (2026-12-20)
+
+
+### Bug Fixes
+
+* Accept 4-digit #RGBA shorthand in COLOR_REGEX ([#230](https://github.com/untemps/svelte-palette/issues/230)) ([afc18b3](https://github.com/untemps/svelte-palette/commit/afc18b309f3bb65d7fd2ab53ff4790041caae723)), closes [#RGBA](https://github.com/untemps/svelte-palette/issues/RGBA)
+* Add .js extensions to relative imports so dist resolves under nodenext ([#310](https://github.com/untemps/svelte-palette/issues/310)) ([3d0c378](https://github.com/untemps/svelte-palette/commit/3d0c378e188be5a8d75055d3dd68ce99db3bea84))
+* Announce loading state and honor reduced motion ([#238](https://github.com/untemps/svelte-palette/issues/238)) ([efc5a16](https://github.com/untemps/svelte-palette/commit/efc5a16fd8e0bbe52b72d5060218e84f5dc92f11))
+* Apply the component's own active class for isActive ([#232](https://github.com/untemps/svelte-palette/issues/232)) ([04f7870](https://github.com/untemps/svelte-palette/commit/04f7870bcf40721be31bad57af4952bc78ba8ea5))
+* Collapse the grouping when the palette is compact ([#281](https://github.com/untemps/svelte-palette/issues/281)) ([17b3588](https://github.com/untemps/svelte-palette/commit/17b358897d47b0e764c0c701e507078b4a83b5de))
+* Crash when showInput is used with color groups ([#226](https://github.com/untemps/svelte-palette/issues/226)) ([9f041fb](https://github.com/untemps/svelte-palette/commit/9f041fbb3df7e1c279ac7bcdb122e8c2f1678e47))
+* Derive the flat compact strip from the full list and the live view params ([#286](https://github.com/untemps/svelte-palette/issues/286)) ([9a497eb](https://github.com/untemps/svelte-palette/commit/9a497ebecbee4cea17ea285b6210ee04dde7e615))
+* Discard superseded async colors resolutions ([#228](https://github.com/untemps/svelte-palette/issues/228)) ([770cd35](https://github.com/untemps/svelte-palette/commit/770cd355bec5bbb54d84cb0bd96932c533eaf06b))
+* Fix usePortal stale closure that breaks the settings panel ([#234](https://github.com/untemps/svelte-palette/issues/234)) ([787c9be](https://github.com/untemps/svelte-palette/commit/787c9be0889ba7bd9b64d50cad900b7605121591))
+* Hide the color preview swatch from assistive tech ([#241](https://github.com/untemps/svelte-palette/issues/241)) ([5421969](https://github.com/untemps/svelte-palette/commit/54219698f198ff8a61d1a144203722c8d2eda3b3))
+* Ignore a tool selection the palette does not offer ([#287](https://github.com/untemps/svelte-palette/issues/287)) ([65acc7b](https://github.com/untemps/svelte-palette/commit/65acc7bf9c6d7a7c32862ac3ee1a78d241550fda))
+* Keep the packaged Palette compiling on every Svelte release the peer range admits ([#288](https://github.com/untemps/svelte-palette/issues/288)) ([ec363ea](https://github.com/untemps/svelte-palette/commit/ec363ea6349dc3275f2af60ae1ebfb7c0eaf4957))
+* Make the compact toggle and resolver inputs fully reactive ([#225](https://github.com/untemps/svelte-palette/issues/225)) ([f3aab47](https://github.com/untemps/svelte-palette/commit/f3aab47003f37172b7eaaa1ce42fe938d130200c))
+* Mount the deletion tooltip button outside the template content ([#309](https://github.com/untemps/svelte-palette/issues/309)) ([79e8238](https://github.com/untemps/svelte-palette/commit/79e8238d12d7fe518cbe27f8b966fd5fa37b0453))
+* Preserve withheld colors and recount the columns when a slot is deleted ([#275](https://github.com/untemps/svelte-palette/issues/275)) ([2f5d28c](https://github.com/untemps/svelte-palette/commit/2f5d28c909484e47b01041b66ad39afca14ffb7d))
+* Resolve a deletion against the rendered view params ([#282](https://github.com/untemps/svelte-palette/issues/282)) ([671a18b](https://github.com/untemps/svelte-palette/commit/671a18b94ba4af9543943c7f3c1926a823e11282))
+* Sanitize unsupported inputType values to text ([#247](https://github.com/untemps/svelte-palette/issues/247)) ([582280c](https://github.com/untemps/svelte-palette/commit/582280c4a8ec48948e8c88df18f1bcf32b12673a))
+* Scope drop deletion area to the owning palette ([#227](https://github.com/untemps/svelte-palette/issues/227)) ([afc3349](https://github.com/untemps/svelte-palette/commit/afc3349ebcbd626206fad1bea0b53acd531b3817))
+* Unify keyboard focus outline across all focusable elements ([#231](https://github.com/untemps/svelte-palette/issues/231)) ([08f7f08](https://github.com/untemps/svelte-palette/commit/08f7f08c40fee2cd305791ed27572bad1d5af787))
+
+
+### chore
+
+* **deps-dev:** Migrate the tooling and the component to SvelteKit 3 and Svelte 5.56 ([#306](https://github.com/untemps/svelte-palette/issues/306)) ([6bf459e](https://github.com/untemps/svelte-palette/commit/6bf459e2494116763408896d2939930ceaffd971))
+
+
+### Features
+
+* Add an error state for async colors ([#250](https://github.com/untemps/svelte-palette/issues/250)) ([367c026](https://github.com/untemps/svelte-palette/commit/367c026231e4f438d63c54af7bd7fa3b27326c98))
+* Add listbox semantics and keyboard navigation to the slot grid ([#219](https://github.com/untemps/svelte-palette/issues/219)) ([63e6073](https://github.com/untemps/svelte-palette/commit/63e6073160a19fa9df5bdf0668fe8d7250f33a07))
+* Announce the keyboard deletion shortcut via aria-keyshortcuts ([#222](https://github.com/untemps/svelte-palette/issues/222)) ([d991d3b](https://github.com/untemps/svelte-palette/commit/d991d3b7305fcbcd7578caf1ff760ec43799e27c))
+* Centralize built-in text labels for i18n and customization ([#252](https://github.com/untemps/svelte-palette/issues/252)) ([00511a7](https://github.com/untemps/svelte-palette/commit/00511a76269f866bf0e309e3d6ddbec16a223417))
+* CSS custom property theming and dark mode ([#254](https://github.com/untemps/svelte-palette/issues/254)) ([cca1725](https://github.com/untemps/svelte-palette/commit/cca17258619d69dfc9e50719496f5636c098b1c5))
+* Emit add/delete callbacks and bindable colors ([#220](https://github.com/untemps/svelte-palette/issues/220)) ([1eb8341](https://github.com/untemps/svelte-palette/commit/1eb834187e2c1a2295e87a38ad63f667fc8c3ec0))
+* Render grouped palettes on multiple rows with row-accurate vertical navigation ([#271](https://github.com/untemps/svelte-palette/issues/271)) ([cb46a05](https://github.com/untemps/svelte-palette/commit/cb46a055f810dd81bdf453667878fa17f743e375))
+* Support rgb/hsl/named colors and alpha ([#258](https://github.com/untemps/svelte-palette/issues/258)) ([d03d2e8](https://github.com/untemps/svelte-palette/commit/d03d2e86e2c42267314a4329991bca123a0b8284))
+* Surface color names on default slots ([#257](https://github.com/untemps/svelte-palette/issues/257)) ([d4ae2ce](https://github.com/untemps/svelte-palette/commit/d4ae2ce3730379d0677bcfea3fcb6bdac8a0508a))
+
+
+### BREAKING CHANGES
+
+* **deps-dev:** The Svelte peer dependency range narrows from ^5.0.0 to
+^5.56.1, because the packaged components now rely on svelte/attachments and
+on const declarations in templates. Consumers on an earlier Svelte 5 release
+must upgrade Svelte before upgrading this package.
+* A compact palette now ignores the grouping in what it renders. With a grouped `colors` list, `isCompact` renders one flat strip through `.palette__cells > ul.palette__listbox` instead of the group markup: `.palette__groups`, `.palette__groups__group`, the group names, the per-group `group` roles and the per-group `ul.palette__cells` grids are not rendered while compact, and the `slot` snippet receives `isCompact: true` with no `groupName`. The collapse is a rendering one: enlarging restores the grouped display, `bind:colors` is still written back as groups, and a deletion from the strip still reports the `groupIndex` and `groupName` of the group the slot resolves to. The strip adds no slot the grouped display does not have: `showTransparentSlot`, `beforeSlot` and `afterSlot` stay out of a grouped palette while it is compact, exactly as they already do while it is expanded.
+* `compactColorIndices` becomes live on a grouped `colors` list, where it was neither read nor written before. It addresses the groups' colors flattened into one list, in group order, and every grouped deletion re-indexes it, from the compact strip as well as from the expanded groups: an index whose color the deletion removed is dropped, as is one already pointing past that flattened list, and the rest shift down. The palette writes only when the re-index actually changes the selection, and it writes a new array rather than mutating the one supplied, so a `bind:compactColorIndices` selection is rewritten by a grouped deletion where it previously stayed inert.
+* `allowDuplicates` and `maxColors`, which apply per group in the grouped display, apply across the single flattened strip while the palette is compact: with `allowDuplicates` left at its `false` default, a color held by two groups renders one slot there where the expanded palette renders one per group, and `maxColors` caps the strip as a whole rather than each group.
+* One deletion from a compact strip over grouped colors can now remove colors from several groups at once and still reports a single `ondelete`. With `allowDuplicates` off the strip deduplicates across the flattened list, so the slot standing for a color two groups hold drops every occurrence the compact selection holds, in whichever group it sits; the event fires once, carrying the deleted occurrence's `index` in its own full group together with that group's `groupIndex` and `groupName`, while the `colors` payload is written back with every affected group already filtered. A consumer that applies the deletion itself from `index` and `groupIndex` instead of taking `colors` wholesale drops the wrong entries. While the groups are displayed the scope is unchanged: a deletion stays inside the group it was made in.
+* A grouped palette whose `compactColorIndices` selection resolves to at least one color now offers the compact tool, and with it the tools row a grouped palette previously carried only when a `settings` snippet supplied one. The tool is offered only once at least one entry of that selection resolves to a color, a rule that also withdraws it from a flat palette whose indices all fall out of range; the `isCompact` prop bypasses that gate, so a palette left with an empty selection while `isCompact` is set renders an empty strip, recoverable through the enlarge button once the source has resolved or rejected — while it is still pending the loader stands in place of the strip and only `isCompact` can lift the compact mode.
+* The enlarge button now renders whenever a compact palette holds something to leave — a resolved list or an error — where it was gated on a resolved list alone. A palette compacted before its `colors` source rejected kept no way out, since the header, the footer and the tools row stay suppressed while compact and the error block was all that remained; that error state now carries the button beside the alert. This is not scoped to grouped palettes: a flat compact palette gains it too, so an error state that rendered the alert alone now renders a control with it. A palette that has never resolved is unchanged — the loader still carries no exit, and only the `isCompact` prop lifts it.
+* The grouped-mode exclusion narrows instead of lifting. "When groups are used, compact mode and the color input are not available." becomes "When groups are used the color input is not available.": a grouped `colors` list now offers the compact toggle whenever an entry of `compactColorIndices` resolves to a color, and collapsing it renders one flat strip of the picked colors, while the color input stays out of a grouped palette whether the groups are displayed or the palette is compact.
+* A compact grouped palette now renders the flat `.palette__listbox` grid in place of its groups, where it previously went on rendering `.palette__groups__group > ul.palette__cells`, so a consumer rule written on the group grid still styles the expanded palette but no longer reaches the compact strip and has to be repeated on `.palette__listbox`. The two grids are not owned the same way: the group grid sits inside `:where()` at zero specificity, so an ordinary rule replaces it, while the library declares the flat grid on `.palette__content > .palette__cells > .palette__listbox` and overrides it again under `.palette__content--compact`, so the repeated rule must outweigh those selectors — a bare `.palette__listbox` rule does not. The strip also brings a `div.palette__cells` wrapper a grouped palette never carried, so a rule written on bare `.palette__cells` rather than on the documented group selector now lands on that flex column too.
+* `ondelete` and `onadd` now address the resolved full list on the flat and grouped paths, where they addressed the rendered slots. `index` is the removed color's position in that full list — in its full group in grouped mode — and `colors`, like the `bind:colors` write-back, carries every entry the grid withholds through `maxColors`, `allowDuplicates` or compact mode. The compact path already behaved this way, so the three paths now agree. A handler that mirrored the deletion into its own state by index — `ondelete={({ index }) => mine.splice(index, 1)}` — removes a different entry as soon as any color is withheld, and one that persisted `colors` now stores the whole list rather than the visible slots: with 40 colors and the default `maxColors: 30`, the bound array kept 29 entries after a deletion and now keeps 39. Index into the full list, or match by value.
+* In grouped mode `bind:colors` and the `ondelete` payload now carry the group list as it was supplied, with only its colors normalized, instead of the renderer's projection. Groups the grid skips and any extra keys they carry — an `id`, a slug, a token name — survive the write-back rather than being stripped, and `groupIndex` reports the group's position in that supplied list rather than among the rendered ones. A consumer that relied on the palette to prune colorless groups, or that compensated for the old rendered offset, must stop doing so. A supplied list mutated in place rather than reassigned is the exception: it drifts out of step with the
+palette, and the resolved groups are handed back in rendered order, `groupIndex` following them.
+* Deleting a slot from the expanded palette now re-indexes a bound `compactColorIndices`, which only a compact deletion used to touch, so the compact subset still points at the same colors once the palette is collapsed again. An index whose color the deletion removed is dropped, as is one the shortened list no longer reaches, and when that empties the subset the compact toggle unmounts with it. A consumer treating `compactColorIndices` as its own configuration — recomputed from a preset, persisted to storage — will see it rewritten by a gesture that never touched it before. Pass a stable reference or bind it; the palette writes only when the deletion actually moves an index.
+* A compact deletion whose rendered subset has drifted from the full list now resolves the slot by value, fires `ondelete` and writes back, where it previously dropped the slot from the view and returned — no callback, no write-back, so the next resolution rebuilt the slot and the deletion undid itself. A handler that is not idempotent, appending to an audit log or POSTing a delete, now receives a call it never used to get.
+* `numColumns` is floored to a whole number and held at a minimum of `1`, on every render rather than only after a deletion. `numColumns={2.5}` produced `repeat(2.5, …)`, which the browser discarded whole, falling the grid back to one implicit column; it now renders two. A palette passing a fractional or sub-one column count changes layout.
+* Each group's `ul.palette__cells` now carries a list reset (`margin`, `padding`,
+`list-style`) declared at 0,2,1 specificity, so an ambient `ul { … }` rule from a CSS reset or a
+framework cannot re-indent a group. The library shipped no rule on that element before, so a
+consumer rule below 0,2,1 — a bare `:global(ul.palette__cells)`, or any rule in a global
+stylesheet — silently loses those three properties where it used to win. Raise the selector above
+the library's two classes: `.my-frame :global(ul.palette__cells)` inside a Svelte component
+compiles to 0,3,1 and wins. Layout is not affected — the grid is declared inside `:where()` at
+0,0,0 and stays overridable at any specificity.
+* Each group's `ul.palette__cells` is now laid out as a grid of `numColumns`
+tracks, mirroring the ungrouped listbox. Grouped palettes that shipped no CSS rendered as a bare
+bulleted, indented list and now render as a grid, and a group holding more colors than
+`numColumns` wraps onto further rows instead of running on one line. Consumers already styling
+`ul.palette__cells` keep their own layout.
+* In grouped palettes `↑` / `↓` no longer treat each group as a single logical row.
+They follow the rendered rows instead: a group wider than `numColumns` is walked row by row, and
+the step crosses into the adjacent group only from that group's top or bottom edge. Grouped
+palettes whose groups all fit within `numColumns` are unaffected.
+* In ungrouped palettes a vertical step into a partly filled last row now clamps to
+that row's last slot instead of being refused. With six slots on four columns, `↓` from the third
+slot did nothing and now moves to the sixth. `↑`, and any step into a full row, are unchanged.
+* The hex-prefixed public names are renamed to color-prefixed because the input now accepts any CSS color format, not hex only.
+
+PaletteInput props:
+- hexLabel      -> colorLabel
+- hexErrorLabel -> colorErrorLabel
+
+PaletteLabels keys (passed through the labels prop) and DEFAULT_LABELS:
+- inputHex      -> inputColor
+- inputHexError -> inputColorError
+- submitHex     -> submitColor
+* Palette no longer sets box-sizing: border-box on the whole host document. Apps that were silently inheriting that reset from this library will revert to content-box on their own elements, which can shift layout. Add your own reset if you relied on it: *, *::before, *::after { box-sizing: border-box; }
+* The `label` prop of `<Palette>` has been removed. The slot listbox accessible name is now driven solely by `labels.slots`. Replace `label="My colors"` with `labels={{ slots: 'My colors' }}`.
+* AddEventArgs renamed to InputAddEventArgs; AddEventArgs now names the palette-level onadd argument
+* The slot grid is now an ARIA listbox with a roving tabindex, which changes the palette's DOM structure, roles and tab behaviour.
+Migrate as follows:
+- Root landmark removed. The palette root no longer carries `role="main"`. Style overrides written against `.palette[role="main"]` must migrate to `.palette[data-palette]`, and code selecting the root by its `main` role must use the `data-palette` / `__palette__` hook instead.
+- Grid layout moved. The flat-mode swatch grid (columns and gaps) is now laid  out on `.palette__listbox` instead of `.palette__cells`, which becomes a flex  wrapper. Style overrides targeting the grid via `.palette__cells` must move to  `.palette__cells > .palette__listbox`.
+- Single tab stop. The grid now exposes a single tab stop (roving tabindex) instead of one per slot. `Tab` moves onto the selected slot (or the first one) and then out of the grid; arrow keys move within it.
+- Slot snippet contract. Consumers rendering custom `slot` / `transparentSlot` snippets must forward the provided `tabindex` (and, for screen-reader parity, `role="option"` and `aria-selected={selected}`) onto their own focusable element to join the arrow-key navigation. `beforeSlot` / `afterSlot` snippets now render outside the listbox and must be a plain element (e.g. a `<div>`, not an `<li>`).
+
 ## [5.4.1](https://github.com/untemps/svelte-palette/compare/v5.4.0...v5.4.1) (2026-07-18)
 
 
