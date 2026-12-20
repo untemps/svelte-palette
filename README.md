@@ -24,7 +24,7 @@
 yarn add @untemps/svelte-palette
 ```
 
-> Requires Svelte 5. For Svelte 4 support, use version 4.x.
+> Requires Svelte `^5.56.1`. For Svelte 4 support, use version 4.x.
 
 ## Usage
 
@@ -800,14 +800,14 @@ If the API is not available, nothing will be rendered.
 
 You can customize the way slots appear into the palette by using the `transition` prop.
 
-This prop works the same way as the [in/out directive](https://svelte.dev/docs#template-syntax-element-directives-in-fn-out-fn) and accepts an object with two properties :
+This prop works the same way as the [in/out directive](https://svelte.dev/docs/svelte/in-and-out) and accepts an object with two properties :
 
-| Value  | Description                                                                                        |
-| ------ | -------------------------------------------------------------------------------------------------- |
-| `fn`   | Transition function (See [Svelte Transitions](https://svelte.dev/docs#run-time-svelte-transition)) |
-| `args` | Parameters to pass to the transition function                                                      |
+| Value  | Description                                                                                      |
+| ------ | ------------------------------------------------------------------------------------------------ |
+| `fn`   | Transition function (See [Svelte Transitions](https://svelte.dev/docs/svelte/svelte-transition)) |
+| `args` | Parameters to pass to the transition function                                                    |
 
-`fn` may be one of the [Svelte exported functions](https://svelte.dev/docs#run-time-svelte-transition) or a custom one as described in the [docs](https://svelte.dev/docs#template-syntax-element-directives-transition-fn-custom-transition-functions).
+`fn` may be one of the [Svelte exported functions](https://svelte.dev/docs/svelte/svelte-transition) or a custom one as described in the [docs](https://svelte.dev/docs/svelte/transition#Custom-transition-functions).
 
 ### Example
 
