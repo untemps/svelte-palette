@@ -28,6 +28,7 @@
 		disabled = false,
 		tabindex = 0,
 		role,
+		class: className = '',
 		transition = null,
 		onselect,
 		...restProps
@@ -48,9 +49,7 @@
 	{role}
 	aria-selected={role === 'option' ? selected : undefined}
 	{...restProps}
-	class:empty={!color}
-	class:selected
-	class:clickable={!disabled}
+	class={[className, { empty: !color, selected, clickable: !disabled }]}
 	style="--color:{color};"
 	{disabled}
 	{tabindex}
