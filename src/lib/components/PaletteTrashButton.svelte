@@ -3,7 +3,7 @@
 
 	import TrashIcon from './icons/TrashIcon.svelte'
 
-	import { DEFAULT_LABELS } from '../labels'
+	import { DEFAULT_LABELS } from '../labels.js'
 
 	interface Props {
 		/** Whether the button is in its active state. */

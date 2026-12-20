@@ -1,4 +1,4 @@
-import type { PaletteIconName } from '../types'
+import type { PaletteIconName } from '../types.js'
 
 export const COMPACT = 'compact' satisfies PaletteIconName
 export const ENLARGE = 'enlarge' satisfies PaletteIconName

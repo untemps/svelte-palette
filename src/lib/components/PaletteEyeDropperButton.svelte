@@ -1,13 +1,13 @@
 <script lang="ts">
-	import { EYE_DROPPER } from '../enums/PaletteIcon'
+	import { EYE_DROPPER } from '../enums/PaletteIcon.js'
 	import PaletteIconButton from './PaletteIconButton.svelte'
 	import { normalizeColor } from '../utils/utils.js'
 
-	import { DEFAULT_LABELS } from '../labels'
+	import { DEFAULT_LABELS } from '../labels.js'
 
 	import type { HTMLButtonAttributes } from 'svelte/elements'
 
-	import type { InputAddEventArgs, ErrorEventArgs } from '../types'
+	import type { InputAddEventArgs, ErrorEventArgs } from '../types.js'
 
 	interface Props {
 		/** Accessible name of the eye-dropper button. */

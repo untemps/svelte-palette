@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { DEFAULT_LABELS } from '../labels'
+	import { DEFAULT_LABELS } from '../labels.js'
 
 	interface Props {
 		/** Text announced by assistive tech while the palette colors are loading. */
