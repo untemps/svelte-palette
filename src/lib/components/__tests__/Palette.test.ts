@@ -4462,7 +4462,7 @@ describe('Built-in label overrides', () => {
 		setup(Palette, { props: { colors, deletionMode: TOOLTIP, labels: { trash: 'Supprimer la couleur' } } })
 		await screen.findAllByTestId('__palette-cell__')
 
-		const template = document.getElementById('tooltip-template') as HTMLTemplateElement
+		const template = document.querySelector('template') as HTMLTemplateElement
 		const trash = template.content.querySelector('[data-testid="__palette-trash-button__"]')
 		expect(trash?.getAttribute('aria-label')).toBe('Supprimer la couleur')
 	})
@@ -5137,5 +5137,44 @@ test('Removes the occurrence a compact slot stands for when duplicates are allow
 			{ name: 'A', colors: [{ value: '#f00' }, { value: '#0f0' }] },
 			{ name: 'B', colors: [{ value: '#00f' }] },
 		],
+	})
+})
+
+describe('Deletion tooltip template', () => {
+	const templates = (container: HTMLElement) => Array.from(container.querySelectorAll('template'))
+	const trashButton = (template: HTMLTemplateElement) =>
+		template.content.querySelector('[data-testid="__palette-trash-button__"]')
+
+	test('Contains the trash button', async () => {
+		const { container } = setup(Palette, { props: { colors: ['#ff0', '#0ff'], deletionMode: TOOLTIP } })
+		await screen.findAllByTestId('__palette-cell__')
+
+		const [template] = templates(container)
+		await waitFor(() => expect(trashButton(template)).not.toBeNull())
+		expect(trashButton(template)?.getAttribute('aria-label')).toBe('Delete color')
+	})
+
+	test('Regenerates the content when the trash label changes', async () => {
+		const { container, rerender } = setup(Palette, {
+			props: { colors: ['#ff0', '#0ff'], deletionMode: TOOLTIP, labels: { trash: 'Delete color' } },
+		})
+		await screen.findAllByTestId('__palette-cell__')
+		const [template] = templates(container)
+
+		await rerender({ colors: ['#ff0', '#0ff'], deletionMode: TOOLTIP, labels: { trash: 'Supprimer' } })
+
+		await waitFor(() => expect(trashButton(template)?.getAttribute('aria-label')).toBe('Supprimer'))
+		expect(template.content.children).toHaveLength(1)
+	})
+
+	test('Uses a unique template id per palette', async () => {
+		const { container } = setup(Palette, { props: { colors: ['#ff0'], deletionMode: TOOLTIP } })
+		const { container: other } = setup(Palette, { props: { colors: ['#0ff'], deletionMode: TOOLTIP } })
+		await waitFor(() => expect(screen.getAllByTestId('__palette-cell__')).toHaveLength(2))
+
+		const ids = [...templates(container), ...templates(other)].map((template) => template.id)
+		expect(ids).toHaveLength(2)
+		expect(new Set(ids).size).toBe(2)
+		expect(trashButton(templates(other)[0])).not.toBeNull()
 	})
 })
