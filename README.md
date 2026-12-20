@@ -24,7 +24,7 @@
 yarn add @untemps/svelte-palette
 ```
 
-> Requires Svelte `^5.56.1`. For Svelte 4 support, use version 4.x.
+> Requires Svelte `^5.56.1` (earlier 5.x releases are no longer supported) and Node.js `>=22.13.0`. For Svelte 4 support, use version 4.x.
 
 ## Usage
 
