@@ -254,10 +254,6 @@
 
 	let _trashTemplateEl: HTMLTemplateElement | undefined = $state()
 
-	// Fills the deletion tooltip template with a trash button. The button is mounted in a detached element of
-	// the main document, then cloned into the template: mounting directly inside the template would make Svelte
-	// look up `ownerDocument.head` on the inert content fragment (which has none), and crash when a pre-bundled
-	// library injects its styles at mount time (vite dev). See issue #289.
 	$effect(() => {
 		const template = _trashTemplateEl
 		if (!template) return
