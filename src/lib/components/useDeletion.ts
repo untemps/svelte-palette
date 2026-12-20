@@ -3,9 +3,9 @@ import type { Action } from 'svelte/action'
 import { useTooltip } from '@untemps/svelte-use-tooltip'
 import { useDropOutside } from '@untemps/svelte-use-drop-outside'
 
-import { TOOLTIP, DROP } from '../enums/PaletteDeletionMode'
+import { TOOLTIP, DROP } from '../enums/PaletteDeletionMode.js'
 
-import type { DeletionMode } from '../types'
+import type { DeletionMode } from '../types.js'
 
 export interface UseDeletionOptions {
 	onDelete?: () => void

@@ -4,9 +4,9 @@
 	import PaletteCompactToggleButton from './PaletteCompactToggleButton.svelte'
 	import PaletteSettingsButton from './PaletteSettingsButton.svelte'
 
-	import { DEFAULT_LABELS } from '../labels'
+	import { DEFAULT_LABELS } from '../labels.js'
 
-	import type { PaletteToolName, ToolSelectEventArgs } from '../types'
+	import type { PaletteToolName, ToolSelectEventArgs } from '../types.js'
 
 	interface Props {
 		/** Tools to display. */

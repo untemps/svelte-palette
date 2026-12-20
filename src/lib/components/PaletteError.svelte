@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { DEFAULT_LABELS } from '../labels'
+	import { DEFAULT_LABELS } from '../labels.js'
 
 	interface Props {
 		/** The error that caused the async `colors` source to reject. Rendered as a message when it yields readable text. */

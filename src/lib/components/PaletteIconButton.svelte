@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { COMPACT, ENLARGE, EYE_DROPPER, PLUS, SETTINGS, TRASH } from '../enums/PaletteIcon'
+	import { COMPACT, ENLARGE, EYE_DROPPER, PLUS, SETTINGS, TRASH } from '../enums/PaletteIcon.js'
 
 	import CompactIcon from './icons/CompactIcon.svelte'
 	import EnlargeIcon from './icons/EnlargeIcon.svelte'
@@ -10,7 +10,7 @@
 
 	import type { HTMLButtonAttributes } from 'svelte/elements'
 
-	import type { PaletteIconName } from '../types'
+	import type { PaletteIconName } from '../types.js'
 
 	interface Props {
 		/** Icon to render. */
