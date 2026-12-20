@@ -1,3 +1,10 @@
+# [6.0.0-beta.28](https://github.com/untemps/svelte-palette/compare/v6.0.0-beta.27...v6.0.0-beta.28) (2026-12-20)
+
+
+### Bug Fixes
+
+* Mount the deletion tooltip button outside the template content ([#309](https://github.com/untemps/svelte-palette/issues/309)) ([8ff75ea](https://github.com/untemps/svelte-palette/commit/8ff75ead3039e3516c7695f422be82855158d21d))
+
 # [6.0.0-beta.27](https://github.com/untemps/svelte-palette/compare/v6.0.0-beta.26...v6.0.0-beta.27) (2026-09-29)
 
 
