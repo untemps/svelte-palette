@@ -1,8 +1,8 @@
 import { extractByIndices } from '@untemps/utils/array/extractByIndices'
 
-import { CSS_NAMED_COLORS } from './namedColors'
+import { CSS_NAMED_COLORS } from './namedColors.js'
 
-import type { ColorGroup, ColorInput, ColorValue, InputType } from '../types'
+import type { ColorGroup, ColorInput, ColorValue, InputType } from '../types.js'
 
 /**
  * A color normalized to an object shape, as consumed internally by the components.

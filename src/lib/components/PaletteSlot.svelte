@@ -2,7 +2,7 @@
 	import type { HTMLButtonAttributes } from 'svelte/elements'
 	import type { TransitionConfig } from 'svelte/transition'
 
-	import type { ColorValue, SelectEventArgs, Transition } from '../types'
+	import type { ColorValue, SelectEventArgs, Transition } from '../types.js'
 
 	interface Props {
 		/** The color value of the slot. */

@@ -15,8 +15,8 @@
 		transformColors,
 	} from '../utils/utils.js'
 
-	import { NONE } from '../enums/PaletteDeletionMode'
-	import { COMPACT, SETTINGS } from '../enums/PaletteTool'
+	import { NONE } from '../enums/PaletteDeletionMode.js'
+	import { COMPACT, SETTINGS } from '../enums/PaletteTool.js'
 
 	import PaletteInput from './PaletteInput.svelte'
 	import PaletteSlot from './PaletteSlot.svelte'
@@ -27,9 +27,9 @@
 	import PaletteSettingsPanel from './PaletteSettingsPanel.svelte'
 	import PaletteCompactToggleButton from './PaletteCompactToggleButton.svelte'
 
-	import useDeletion from './useDeletion'
+	import useDeletion from './useDeletion.js'
 
-	import { DEFAULT_LABELS } from '../labels'
+	import { DEFAULT_LABELS } from '../labels.js'
 
 	import type { Snippet } from 'svelte'
 
@@ -60,7 +60,7 @@
 		ToolsSnippetProps,
 		Transition,
 		TransparentSlotSnippetProps,
-	} from '../types'
+	} from '../types.js'
 
 	interface Props {
 		colors?: ColorsProp | null

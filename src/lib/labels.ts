@@ -1,4 +1,4 @@
-import type { PaletteLabels } from './types'
+import type { PaletteLabels } from './types.js'
 
 /**
  * The built-in text and accessibility labels used by `Palette` and its default primitives. Spread and override

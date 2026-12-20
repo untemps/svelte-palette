@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { COMPACT, ENLARGE } from '../enums/PaletteIcon'
+	import { COMPACT, ENLARGE } from '../enums/PaletteIcon.js'
 	import PaletteIconButton from './PaletteIconButton.svelte'
 
-	import { DEFAULT_LABELS } from '../labels'
+	import { DEFAULT_LABELS } from '../labels.js'
 
 	import type { HTMLButtonAttributes } from 'svelte/elements'
 

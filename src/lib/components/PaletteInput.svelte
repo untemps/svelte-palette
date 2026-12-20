@@ -1,17 +1,17 @@
 <script lang="ts">
 	import { onMount, untrack } from 'svelte'
 
-	import { PLUS } from '../enums/PaletteIcon'
+	import { PLUS } from '../enums/PaletteIcon.js'
 
 	import PaletteIconButton from './PaletteIconButton.svelte'
 	import PaletteSlot from './PaletteSlot.svelte'
 	import PaletteEyeDropperButton from './PaletteEyeDropperButton.svelte'
 
-	import { COLOR_REGEX, isColorValid, normalizeColor, normalizeInputType } from '../utils/utils'
+	import { COLOR_REGEX, isColorValid, normalizeColor, normalizeInputType } from '../utils/utils.js'
 
-	import { DEFAULT_LABELS } from '../labels'
+	import { DEFAULT_LABELS } from '../labels.js'
 
-	import type { InputAddEventArgs, ColorValue, InputType } from '../types'
+	import type { InputAddEventArgs, ColorValue, InputType } from '../types.js'
 
 	interface Props {
 		/** The color pre-filled in the input. */
