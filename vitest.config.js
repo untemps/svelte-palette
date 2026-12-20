@@ -11,7 +11,7 @@ export default defineConfig({
 		unstubGlobals: true,
 		coverage: {
 			reporter: ['text', 'lcov'],
-			exclude: ['src/routes/**', 'svelte.config.js', 'commitlint.config.js', 'dist/**', '.svelte-kit/**'],
+			exclude: ['src/routes/**', 'commitlint.config.js', 'dist/**', '.svelte-kit/**'],
 		},
 		setupFiles: ['./vitest.setup.js'],
 	},
