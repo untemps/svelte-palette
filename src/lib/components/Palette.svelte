@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { flushSync, mount, tick, unmount, untrack } from 'svelte'
+	import { mount, tick, unmount, untrack } from 'svelte'
 	import { fromAction } from 'svelte/attachments'
 
 	import {
@@ -136,6 +136,7 @@
 	}: Props & Omit<HTMLAttributes<HTMLDivElement>, keyof Props> = $props()
 
 	const _paletteId = $props.id()
+	const _tooltipTemplateId = `${_paletteId}-tooltip-template`
 
 	let _colors = $state<NormalizedColor[] | null>(null)
 	let _fullColors = $state<NormalizedColor[] | null>(null)
@@ -259,7 +260,6 @@
 		if (!template) return
 		const host = document.createElement('div')
 		const button = mount(PaletteTrashButton, { target: host, props: { deleteLabel: _labels.trash } })
-		flushSync()
 		const element = host.firstElementChild
 		if (element) template.content.replaceChildren(element.cloneNode(true))
 		unmount(button)
@@ -1002,7 +1002,7 @@
 										deletionMode,
 										areaSelector: `[data-palette-id="${_paletteId}"]`,
 										onDelete: () => _removeGroupColor(groupIndex, colorIndex),
-										tooltipContentSelector,
+										tooltipContentSelector: tooltipContentSelector || `#${_tooltipTemplateId}`,
 										tooltipClassName,
 									}))}
 								>
@@ -1081,7 +1081,7 @@
 								deletionMode,
 								areaSelector: `[data-palette-id="${_paletteId}"]`,
 								onDelete: () => _onDelete(index),
-								tooltipContentSelector,
+								tooltipContentSelector: tooltipContentSelector || `#${_tooltipTemplateId}`,
 								tooltipClassName,
 							}))}
 						>
@@ -1174,7 +1174,7 @@
 	</PaletteSettingsPanel>
 {/if}
 
-<template id="tooltip-template" bind:this={_trashTemplateEl}></template>
+<template id={_tooltipTemplateId} bind:this={_trashTemplateEl}></template>
 
 <style>
 	.palette,
