@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { Palette } from '$lib'
-	import type { ColorsProp } from '$lib/types'
+	import { Palette } from '../../lib'
+	import type { ColorsProp } from '../../lib/types'
 
 	import Card from '../components/Card.svelte'
 	import { getPaletteTheme } from '../lib/theme.svelte'

@@ -109,8 +109,7 @@
 				value={color}
 				aria-label={colorLabel}
 				title={colorErrorLabel}
-				class="palette_input__input"
-				class:palette_input__input--color={_inputType === 'color'}
+				class={['palette_input__input', { 'palette_input__input--color': _inputType === 'color' }]}
 				onfocus={_onInputFocus}
 				onblur={_onInputBlur}
 				oninput={_onInputChange}

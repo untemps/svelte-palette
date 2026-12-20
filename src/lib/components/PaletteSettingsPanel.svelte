@@ -1,5 +1,6 @@
 <script module lang="ts">
 	import type { Action } from 'svelte/action'
+	import { fromAction } from 'svelte/attachments'
 
 	export const usePortal: Action<HTMLElement, { target?: string; visible?: boolean }> = (
 		node,
@@ -64,9 +65,8 @@
 </script>
 
 <section
-	class="palette__settings__panel"
-	class:palette__settings__panel--visible={isVisible}
-	use:usePortal={{ target, visible: isVisible }}
+	class={['palette__settings__panel', { 'palette__settings__panel--visible': isVisible }]}
+	{@attach fromAction(usePortal, () => ({ target, visible: isVisible }))}
 >
 	{@render children?.()}
 </section>
