@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { tick, untrack } from 'svelte'
+	import { fromAction } from 'svelte/attachments'
 
 	import {
 		calculateColorGroups,
@@ -943,7 +944,10 @@
 </script>
 
 <div {...restProps} data-palette-id={_paletteId} class="palette {className}" data-testid="__palette__" data-palette>
-	<section class="palette__content" class:palette__content--compact={_isCompact} style="--num-columns: {_numColumns}">
+	<section
+		class={['palette__content', { 'palette__content--compact': _isCompact }]}
+		style="--num-columns: {_numColumns}"
+	>
 		{#if !_isCompact}
 			{@render header?.({ selectedColor })}
 		{/if}
@@ -975,19 +979,19 @@
 							aria-label={presentational ? undefined : group.name || undefined}
 						>
 							{#each group.colors as color, colorIndex (`${color.value}_${colorIndex}`)}
-								{@const cellIndex = (_groupOffsets[groupIndex] ?? 0) + colorIndex}
+								{const cellIndex = $derived((_groupOffsets[groupIndex] ?? 0) + colorIndex)}
 								<li
 									data-testid="__palette-cell__"
 									class="palette__cells__cell"
 									role="presentation"
 									tabindex={deletionMode === NONE ? undefined : -1}
-									use:useDeletion={{
+									{@attach fromAction(useDeletion, () => ({
 										deletionMode,
 										areaSelector: `[data-palette-id="${_paletteId}"]`,
 										onDelete: () => _removeGroupColor(groupIndex, colorIndex),
 										tooltipContentSelector,
 										tooltipClassName,
-									}}
+									}))}
 								>
 									{#if colorSlot}
 										{@render colorSlot({
@@ -1054,19 +1058,19 @@
 						</li>
 					{/if}
 					{#each _renderedColors as color, index (`${color.value}_${index}`)}
-						{@const cellIndex = index + (_showsTransparentSlot ? 1 : 0)}
+						{const cellIndex = $derived(index + (_showsTransparentSlot ? 1 : 0))}
 						<li
 							data-testid="__palette-cell__"
 							class="palette__cells__cell"
 							role="presentation"
 							tabindex={deletionMode === NONE ? undefined : -1}
-							use:useDeletion={{
+							{@attach fromAction(useDeletion, () => ({
 								deletionMode,
 								areaSelector: `[data-palette-id="${_paletteId}"]`,
 								onDelete: () => _onDelete(index),
 								tooltipContentSelector,
 								tooltipClassName,
-							}}
+							}))}
 						>
 							{#if colorSlot}
 								{@render colorSlot({
