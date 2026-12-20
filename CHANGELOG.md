@@ -1,3 +1,10 @@
+# [6.0.0-beta.29](https://github.com/untemps/svelte-palette/compare/v6.0.0-beta.28...v6.0.0-beta.29) (2026-12-20)
+
+
+### Bug Fixes
+
+* Add .js extensions to relative imports so dist resolves under nodenext ([#298](https://github.com/untemps/svelte-palette/issues/298)) ([#310](https://github.com/untemps/svelte-palette/issues/310)) ([aeaa8e1](https://github.com/untemps/svelte-palette/commit/aeaa8e1610723b8bc9235bb55f245fcdedf4dd61))
+
 # [6.0.0-beta.28](https://github.com/untemps/svelte-palette/compare/v6.0.0-beta.27...v6.0.0-beta.28) (2026-12-20)
 
 
